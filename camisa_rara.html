@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#090c10">
+<title>Camisa Rara | Colecione Lendas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+
+<style>
+:root{--bg:#090c10;--surface:#11161d;--line:#29323c;--text:#f1f3ef;--muted:#89939e;--green:#b8f36b;--gold:#e8c477;--blue:#71baff;--purple:#bd91ff;--red:#ff8585}*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;min-height:100vh;overflow-x:hidden}.background-texture{position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 80% 5%,#a9e84c0d,transparent 32%),radial-gradient(ellipse at 0 45%,#31465c18,transparent 35%),repeating-linear-gradient(135deg,transparent 0 3px,#ffffff04 4px,transparent 5px)}.topbar{min-height:78px;padding:0 5%;display:flex;align-items:center;justify-content:space-between;gap:16px;background:#090c10ef;border-bottom:1px solid #ffffff13;position:sticky;top:0;z-index:20;backdrop-filter:blur(18px)}.brand,.footer-brand{color:white;text-decoration:none;font:900 29px 'Barlow Condensed',sans-serif;letter-spacing:1px;white-space:nowrap}.brand span,.footer-brand span{color:var(--green)}.brand small{font:600 9px Inter;vertical-align:top;color:var(--muted)}.desktop-nav{display:flex;gap:4px;height:78px;align-items:center}.nav-link{height:100%;padding:0 11px;color:var(--muted);background:none;border:0;border-bottom:2px solid transparent;cursor:pointer;font:700 11px Inter;white-space:nowrap}.nav-link:hover,.nav-link.active{color:var(--green)}.nav-link.active{border-bottom-color:var(--green)}.header-right{display:flex;align-items:center;gap:12px}.coin-wallet{display:flex;align-items:center;gap:9px;background:#1c241b;border:1px solid #7aab483d;padding:10px 15px;border-radius:10px;font-size:13px}.coin-wallet span{color:var(--gold);font-size:18px}.user-avatar{width:37px;height:37px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#d7f5a0,#75a83e);color:#10160c;font-weight:900}.main-container{max-width:1240px;margin:auto;padding:38px 25px 80px}.page{display:none;animation:pageIn .35s ease}.page.active{display:block}@keyframes pageIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}.eyebrow{color:var(--green);font-size:10px;font-weight:900;letter-spacing:2.5px}.welcome-row{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:28px}.welcome-row h1,.page-heading h1{font:900 clamp(42px,6vw,66px)/.95 'Barlow Condensed';margin:12px 0}.welcome-row h1 span,.page-heading h1 span{color:var(--green)}.welcome-row p,.page-heading p{color:var(--muted);font-size:13px;line-height:1.7}.level-box{min-width:175px;padding:14px 18px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(135deg,#1b251c,#11161d)}.level-box span,.level-box small{display:block;font-size:9px;color:var(--muted);font-weight:800;letter-spacing:1px}.level-box strong{display:block;font:900 32px 'Barlow Condensed';color:var(--green);margin:5px 0}.hero-banner{min-height:365px;background:radial-gradient(ellipse at 75% 45%,#8ebf4533,transparent 40%),linear-gradient(110deg,#1c2522,#11171b 60%,#19221b);border:1px solid #78934a45;border-radius:19px;position:relative;overflow:hidden;display:flex;align-items:center;padding:45px;box-shadow:inset 0 1px #ffffff0b,0 25px 60px #0005}.hero-banner:after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(125deg,transparent 0 12px,#ffffff05 13px 14px)}.hero-content{position:relative;z-index:2;max-width:520px}.hero-tag{color:var(--gold);font-size:9px;font-weight:900;letter-spacing:2px}.hero-content h2{font:900 clamp(42px,5vw,61px)/.91 'Barlow Condensed';margin:17px 0}.hero-content h2 span{color:var(--green)}.hero-content p{color:#b0b8b1;font-size:12px;line-height:1.8;max-width:400px;margin-bottom:23px}.primary-button{border:0;background:linear-gradient(135deg,#d4ff91,#a6df59);color:#18230d;padding:15px 22px;border-radius:8px;font:900 11px Inter;cursor:pointer;transition:.25s;box-shadow:0 5px 20px #a9e84c25}.primary-button:hover{transform:translateY(-3px);box-shadow:0 9px 28px #a9e84c45}.primary-button span{margin-left:12px}.hero-decoration{position:absolute;width:46%;height:100%;right:0;top:0;display:grid;place-items:center}.hero-circle{position:absolute;width:280px;height:280px;border:1px solid #b8f36b45;border-radius:50%;box-shadow:0 0 70px #b8f36b12}.hero-circle:before,.hero-circle:after{content:"";position:absolute;inset:20px;border:1px solid #b8f36b26;border-radius:50%}.hero-circle:after{inset:40px}.hero-shirt{position:relative;z-index:2;width:205px;height:225px;filter:drop-shadow(0 20px 25px #000a);animation:float 4s ease-in-out infinite}.hero-shirt svg{width:100%;height:100%}@keyframes float{50%{transform:translateY(-12px) rotate(-4deg)}}.hero-decoration-text{position:absolute;bottom:24px;color:#ffffff35;font-size:9px;letter-spacing:4px;font-weight:900}.banner-number{position:absolute;right:25px;top:15px;color:#ffffff0b;font:900 100px 'Barlow Condensed'}.quick-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:19px 0 40px}.quick-card{display:flex;align-items:center;gap:13px;background:linear-gradient(145deg,#171e26,#11161d);border:1px solid var(--line);padding:17px;border-radius:12px;transition:.2s}.quick-card:hover{border-color:#b8f36b66;transform:translateY(-3px)}.quick-icon{font-size:23px}.quick-card small{display:block;font-size:8px;color:var(--muted);font-weight:800;letter-spacing:.8px}.quick-card strong{display:block;font:800 22px 'Barlow Condensed';margin-top:5px}.section-heading{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:17px}.section-heading h2,.analytics-panel h2,.odds-panel h2{font:900 29px 'Barlow Condensed';margin-top:5px}.text-button{background:none;border:0;color:var(--green);font-weight:900;font-size:10px;cursor:pointer}.page-heading{margin:12px 0 30px}.page-heading.centered{text-align:center}.catalog-toolbar{display:flex;gap:10px;margin-bottom:17px}.catalog-toolbar input,.catalog-toolbar select{background:#141a22;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:13px;font:600 11px Inter;outline:none}.catalog-toolbar input{flex:1;min-width:120px}.catalog-toolbar input:focus,.catalog-toolbar select:focus{border-color:var(--green)}.catalog-summary{display:flex;justify-content:space-between;margin:20px 0;font-size:9px;color:var(--muted);font-weight:800;letter-spacing:1px}.catalog-summary span:first-child{color:var(--green)}.shirt-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.shirt-card{background:linear-gradient(145deg,#1a222c,#10151c 75%);border:1px solid #2b3541;border-radius:13px;padding:15px;position:relative;overflow:hidden;transition:.25s;min-width:0;box-shadow:inset 0 1px #ffffff08}.shirt-card:before{content:"";position:absolute;inset:0;background:linear-gradient(130deg,#ffffff08,transparent 40%);pointer-events:none}.shirt-card:hover{transform:translateY(-5px);border-color:#b8f36b65;box-shadow:0 15px 35px #0005}.shirt-art{height:175px;display:grid;place-items:center;background:radial-gradient(ellipse,#ffffff0b,transparent 68%);position:relative}.shirt-art svg{width:130px;height:145px;filter:drop-shadow(0 15px 12px #0009);transition:.3s}.shirt-card:hover .shirt-art svg{transform:scale(1.07) rotate(-3deg)}.shirt-info{position:relative}.shirt-info h3{font:800 22px 'Barlow Condensed';margin:10px 0 4px}.shirt-info p{font-size:10px;color:var(--muted)}.shirt-data{display:flex;justify-content:space-between;gap:5px;margin-top:13px;padding-top:12px;border-top:1px solid #ffffff10;font-size:10px;color:var(--muted)}.shirt-data strong{color:var(--green)}.shirt-quantity{position:absolute;top:12px;right:12px;padding:6px 9px;background:#b8f36b18;color:var(--green);border:1px solid #b8f36b40;border-radius:20px;font-size:9px;font-weight:900}.rarity{display:inline-block;border-radius:5px;padding:5px 8px;font-size:9px;font-weight:900;text-transform:uppercase;letter-spacing:.6px}.common{color:#c0c7ce;background:#78838c26;border:1px solid #a3adb126}.rare{color:var(--blue);background:#459fff19;border:1px solid #459fff50}.epic{color:var(--purple);background:#aa72ff19;border:1px solid #aa72ff50}.legendary{color:var(--gold);background:#f2c65b19;border:1px solid #f2c65b65}.mythic{color:var(--red);background:#ff646419;border:1px solid #ff646465}.shirt-card.legendary-card{border-color:#e8c47755}.shirt-card.mythic-card{border-color:#ff858566}.collection-overview{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:25px}.collection-overview>div{padding:17px;background:#151d24;border:1px solid var(--line);border-radius:10px}.collection-overview small{display:block;color:var(--muted);font-size:9px;font-weight:800;letter-spacing:.7px}.collection-overview strong{display:block;color:var(--green);font:900 26px 'Barlow Condensed';margin-top:6px}.empty-state{grid-column:1/-1;text-align:center;background:var(--surface);border:1px dashed #46515d;border-radius:14px;padding:55px 20px;color:var(--muted)}.empty-state strong{display:block;color:white;font:800 25px 'Barlow Condensed';margin-bottom:8px}.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-bottom:18px}.stat-panel{padding:21px;border:1px solid var(--line);background:linear-gradient(145deg,#1a222c,#11161d);border-radius:12px}.stat-panel.highlight{border-color:#b8f36b65;background:linear-gradient(145deg,#202d20,#111a16)}.stat-panel small{display:block;color:var(--muted);font-size:9px;font-weight:900;letter-spacing:.8px}.stat-panel strong{display:block;font:900 34px 'Barlow Condensed';margin:12px 0 5px}.stat-panel.highlight strong{color:var(--green)}.stat-panel span{color:var(--muted);font-size:10px}.analytics-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:15px}.analytics-panel{padding:24px;border:1px solid var(--line);border-radius:13px;background:var(--surface)}.rarity-row{margin-top:22px}.rarity-label{display:flex;justify-content:space-between;gap:10px;font-size:10px;margin-bottom:8px}.rarity-label strong{color:var(--muted)}.progress-track{height:9px;background:#090d11;border-radius:20px;overflow:hidden;margin:13px 0}.progress-track div{height:100%;width:0;background:linear-gradient(90deg,#80b93b,var(--green));border-radius:20px;transition:width .5s}.progress-info{display:flex;justify-content:space-between;font-size:11px;margin-top:20px}.progress-info strong{color:var(--green)}.analytics-panel>p{color:var(--muted);font-size:10px;line-height:1.7;margin-top:12px}.pack-showcase{min-height:360px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:30px;background:radial-gradient(ellipse at 30% 50%,#9fc85b25,transparent 42%),linear-gradient(135deg,#202a24,#12191d);border:1px solid #a6d36a45;border-radius:18px;padding:30px;position:relative;overflow:hidden}.pack-glow{position:absolute;width:300px;height:300px;left:15%;top:50%;transform:translateY(-50%);border-radius:50%;background:#a9e84c12;filter:blur(60px)}.pack-art{width:190px;height:245px;position:relative;z-index:1;margin:auto;border-radius:14px;background:linear-gradient(145deg,#e3ffab,#5d9631);border:2px solid #ffffff77;box-shadow:0 20px 60px #0009,0 0 35px #b8f36b30;display:flex;flex-direction:column;justify-content:center;align-items:center;color:#17220d;transform:rotate(-5deg);transition:.3s}.pack-art:before{content:"";position:absolute;inset:9px;border:1px dashed #304c1a99;border-radius:8px}.pack-symbol{font:900 90px 'Barlow Condensed';line-height:1}.pack-art span{font:900 20px 'Barlow Condensed';letter-spacing:2px}.pack-art small{font-size:8px;font-weight:900;letter-spacing:2px;margin-top:5px}.pack-info{position:relative;z-index:2}.pack-info h2{font:900 39px/.95 'Barlow Condensed';margin:14px 0}.pack-info p{font-size:11px;line-height:1.8;color:var(--muted);max-width:360px}.pack-price{font:900 31px 'Barlow Condensed';color:var(--green);margin:19px 0}.pack-price span{font:800 10px Inter;color:var(--gold)}.open-pack-button{width:100%;max-width:280px}.pack-note{display:block;color:var(--muted);font-size:9px;margin-top:13px;line-height:1.6}.odds-panel{padding:23px;margin-top:20px;background:var(--surface);border:1px solid var(--line);border-radius:13px}.odds-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:22px}.odds-grid>div{padding:13px;border-radius:8px;background:#090d12;display:flex;flex-direction:column;gap:12px;align-items:flex-start}.odds-grid strong{font:900 22px 'Barlow Condensed'}.result-card{margin-top:22px;padding:30px;border:1px solid #b8f36b75;border-radius:16px;background:radial-gradient(ellipse at top,#a9e84c18,transparent 70%),#111b16;text-align:center;animation:reveal .55s ease}@keyframes reveal{from{opacity:0;transform:scale(.8)}to{opacity:1;transform:scale(1)}}.result-card .shirt-art{width:190px;height:190px;margin:10px auto}.result-card .shirt-art svg{width:100%;height:100%}.result-card h2{font:900 36px 'Barlow Condensed';margin:10px}.result-card p{color:var(--muted);font-size:12px;margin:8px}.result-price{color:var(--green);font:900 30px 'Barlow Condensed';margin:12px}.result-actions{display:flex;justify-content:center;gap:10px;margin-top:20px}.secondary-button{background:#242f28;border:1px solid #506347;color:var(--green);padding:12px 18px;border-radius:8px;font-weight:900;cursor:pointer}.toast{position:fixed;z-index:100;bottom:25px;left:50%;transform:translate(-50%,25px);padding:13px 20px;border-radius:9px;background:var(--green);color:#15200c;font-size:11px;font-weight:900;opacity:0;pointer-events:none;transition:.25s;box-shadow:0 10px 35px #0008}.toast.show{opacity:1;transform:translate(-50%,0)}footer{border-top:1px solid #ffffff13;background:#090c10;padding:35px 20px;text-align:center}.footer-brand{font-size:25px}footer p{color:var(--muted);font-size:11px;margin:9px 0}footer small{color:#59616b;font-size:8px;letter-spacing:1px}
+@media(max-width:950px){.shirt-grid{grid-template-columns:repeat(3,1fr)}.quick-stats,.stats-grid{grid-template-columns:repeat(2,1fr)}.nav-link{padding:0 7px;font-size:10px}}
+@media(max-width:680px){.topbar{height:65px;min-height:65px;padding:0 12px}.desktop-nav{display:flex;position:fixed;bottom:0;left:0;width:100%;height:65px;justify-content:space-around;background:#10161ef5;border-top:1px solid var(--line);z-index:30;backdrop-filter:blur(15px)}.nav-link{flex:1;padding:5px 1px;height:100%;font-size:8px}.header-right{gap:7px}.coin-wallet{padding:8px}.main-container{padding:25px 14px 100px}.welcome-row{align-items:flex-start}.welcome-row h1{font-size:43px}.level-box{min-width:110px;padding:10px}.level-box span{font-size:7px}.hero-banner{min-height:390px;align-items:flex-start;padding:30px 22px}.hero-content h2{font-size:43px}.hero-decoration{width:100%;height:180px;top:auto;bottom:-15px;opacity:.45}.hero-shirt{width:125px;height:140px}.hero-circle{width:160px;height:160px}.quick-stats{gap:8px}.quick-card{padding:12px 9px;gap:8px}.quick-icon{font-size:19px}.quick-card small{font-size:7px}.quick-card strong{font-size:18px}.shirt-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.shirt-card{padding:10px}.shirt-art{height:125px}.shirt-art svg{width:100px;height:115px}.shirt-info h3{font-size:18px}.shirt-data{font-size:8px}.catalog-toolbar{flex-wrap:wrap}.catalog-toolbar input{flex-basis:100%}.catalog-toolbar select{flex:1;min-width:0}.collection-overview{gap:7px}.collection-overview>div{padding:12px 8px}.collection-overview small{font-size:7px}.collection-overview strong{font-size:20px}.analytics-grid,.pack-showcase{grid-template-columns:1fr}.pack-showcase{padding:25px 20px}.pack-art{width:150px;height:190px}.pack-symbol{font-size:70px}.odds-grid{grid-template-columns:repeat(2,1fr)}.odds-grid>div:last-child{grid-column:1/-1}.stat-panel{padding:15px 10px}.stat-panel strong{font-size:25px}.stat-panel small{font-size:7px}.section-heading h2{font-size:23px}.page-heading h1{font-size:42px}.toast{max-width:90%;white-space:normal;text-align:center}footer{padding-bottom:85px}}
+
+
+/*  VENDA, RECOMPENSA DIÁRIA E PERFIL */
+.profile-shortcut{border:0;cursor:pointer;font:900 14px Inter;display:grid;place-items:center}
+.sell-button{display:flex;align-items:center;justify-content:center;gap:7px;width:100%;margin-top:12px;padding:10px 9px;border-radius:7px;border:1px solid #b8f36b55;background:#b8f36b12;color:var(--green);font:900 9px Inter;letter-spacing:.5px;cursor:pointer;transition:.2s}
+.sell-button:hover{background:#b8f36b;color:#15200c;transform:translateY(-2px)}
+.sell-button strong{font-size:10px}
+.daily-reward-panel{display:flex;justify-content:space-between;align-items:center;gap:25px;margin:20px 0;padding:25px 28px;border:1px solid #e8c47755;border-radius:14px;background:radial-gradient(ellipse at 85% 50%,#e8c47718,transparent 45%),linear-gradient(120deg,#28251b,#151a1c)}
+.daily-reward-copy{max-width:520px}.daily-reward-copy h2{font:900 29px 'Barlow Condensed';margin:7px 0}.daily-reward-copy p{font-size:11px;line-height:1.7;color:var(--muted)}
+.daily-reward-action{display:flex;flex-direction:column;align-items:flex-start;gap:9px;min-width:225px}.daily-reward-badge{font-size:9px;color:var(--gold);font-weight:900;letter-spacing:1px}.daily-reward-action small{font-size:9px;color:var(--muted)}
+.daily-reward-action button:disabled{opacity:.45;cursor:not-allowed;filter:grayscale(.6);transform:none}
+.profile-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:18px;max-width:900px}
+.profile-preview,.profile-editor{padding:28px;border:1px solid var(--line);border-radius:15px;background:linear-gradient(145deg,#1a222c,#11161d)}
+.profile-preview{text-align:center;display:flex;align-items:center;flex-direction:column;justify-content:center;min-height:330px}
+.profile-avatar-large{width:100px;height:100px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#d7f5a0,#75a83e);color:#10160c;font:900 35px Inter;margin-bottom:18px;box-shadow:0 0 40px #b8f36b20}
+.profile-avatar-large.blue{background:linear-gradient(135deg,#a4dcff,#438bd0);color:#081b2b}
+.profile-avatar-large.purple{background:linear-gradient(135deg,#e0c2ff,#9661d5);color:#241137}
+.profile-avatar-large.gold{background:linear-gradient(135deg,#ffe6a1,#c58d30);color:#30200a}
+.profile-preview h2{font:900 32px 'Barlow Condensed';margin:8px 0 3px}.profile-preview>p{font-size:10px;color:var(--muted)}
+.profile-mini-stats{display:flex;gap:35px;margin-top:25px}.profile-mini-stats div{display:flex;flex-direction:column;gap:3px}.profile-mini-stats strong{font:900 24px 'Barlow Condensed';color:var(--green)}.profile-mini-stats small{font-size:8px;color:var(--muted);font-weight:900;letter-spacing:1px}
+.profile-editor h2{font:900 28px 'Barlow Condensed';margin:8px 0 20px}.profile-editor label{display:block;font-size:10px;font-weight:800;color:#c5cbd0;margin:14px 0 7px}
+.profile-editor input,.profile-editor select{width:100%;padding:13px;border-radius:8px;border:1px solid var(--line);background:#090e14;color:var(--text);outline:none;font:600 11px Inter}
+.profile-editor input:focus,.profile-editor select:focus{border-color:var(--green)}.profile-editor .primary-button{margin-top:20px;width:100%}
+.profile-note{font-size:9px;line-height:1.7;color:var(--muted);margin-top:15px}
+@media(max-width:680px){.daily-reward-panel{flex-direction:column;align-items:flex-start;padding:20px}.daily-reward-action{width:100%;min-width:0}.daily-reward-action button{width:100%}.profile-layout{grid-template-columns:1fr}.profile-preview{min-height:260px}.desktop-nav{overflow-x:auto}.nav-link{min-width:58px}}
+
+/* INTEGRAÇÃO DO JOGO DA MEMÓRIA */
+.memory-game-frame{width:100%;height:1250px;overflow:hidden;border:1px solid var(--line);border-radius:14px;background:#090c10;box-shadow:0 15px 40px #0005}
+.memory-game-frame iframe{display:block;width:100%;height:100%;border:0}
+@media(max-width:680px){.memory-game-frame{height:1450px;border-radius:10px}}
+
+/* GERENCIAMENTO DA COLEÇÃO, FAVORITOS E ACESSIBILIDADE */
+.collection-actions{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:-3px 0 18px}
+.favorite-filter{display:flex;align-items:center;gap:9px;color:var(--muted);font-size:11px;cursor:pointer}
+.favorite-filter input{accent-color:var(--green);width:16px;height:16px}
+.managed-shirt-card{padding-top:38px}
+.favorite-button{position:absolute;z-index:2;top:10px;left:12px;width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:#0b1118;color:#aeb8c3;font-size:22px;line-height:1;cursor:pointer}
+.favorite-button.is-favorite{color:#f2c65b;border-color:#f2c65b88;background:#f2c65b18}
+.shirt-management{display:flex;gap:7px;margin-top:12px}
+.shirt-management button{flex:1;padding:9px 5px;font-size:9px}
+.delete-shirt-button{border:1px solid #ff646455;background:#ff646412;color:#ff8585;border-radius:8px;font-weight:900;cursor:pointer}
+.shirt-modal[hidden]{display:none}
+.shirt-modal{position:fixed;z-index:200;inset:0;display:grid;place-items:center;padding:18px}
+.shirt-modal-backdrop{position:absolute;inset:0;background:#000b;backdrop-filter:blur(5px)}
+.shirt-modal-content{position:relative;width:min(100%,440px);padding:28px;background:#151d24;border:1px solid #b8f36b55;border-radius:15px;box-shadow:0 25px 80px #000b}
+.shirt-modal-content h2{font:900 30px 'Barlow Condensed';margin:8px 0 20px}
+.modal-close{position:absolute;right:14px;top:10px;border:0;background:none;color:var(--muted);font-size:28px;cursor:pointer}
+.shirt-modal-content label{display:block;margin:14px 0 7px;color:#c5cbd0;font-size:11px;font-weight:800}
+.shirt-modal-content input,.shirt-modal-content select{width:100%;padding:13px;border-radius:8px;border:1px solid var(--line);background:#090e14;color:var(--text);font:600 12px Inter}
+.modal-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:22px}
+.modal-actions .primary-button{margin:0}
+body.modal-open{overflow:hidden}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+@media(max-width:680px){.collection-actions{align-items:stretch;flex-direction:column}.collection-actions .primary-button{width:100%}.shirt-modal-content{padding:23px 18px}.modal-actions{flex-direction:column-reverse}.modal-actions button{width:100%}}
+</style>
+<style>
+#jogo .background-texture {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  background: radial-gradient(ellipse at 80% 5%, #a9e84c0d, transparent 32%),
+              radial-gradient(ellipse at 0 45%, #31465c18, transparent 35%),
+              repeating-linear-gradient(135deg, transparent 0 3px, #ffffff04 4px, transparent 5px);
+}
+#jogo .topbar {
+  min-height: 70px;
+  padding: 0 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #090c10ef;
+  border-bottom: 1px solid #ffffff13;
+  backdrop-filter: blur(18px);
+}
+#jogo .brand {
+  color: white;
+  text-decoration: none;
+  font: 900 29px "Barlow Condensed", sans-serif;
+  letter-spacing: 1px;
+}
+#jogo .brand span { color: var(--green); }
+#jogo .brand small { font: 600 9px Inter; vertical-align: top; color: var(--muted); }
+#jogo .coin-wallet {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #1c241b;
+  border: 1px solid #7aab483d;
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-size: 13px;
+  color: var(--text);
+}
+#jogo .coin-wallet span { font-size: 16px; }
+#jogo .ranking-btn {
+  cursor: pointer;
+  transition: .2s;
+}
+#jogo .ranking-btn:hover {
+  border-color: var(--green);
+  background: #253323;
+}
+#jogo .main-container {
+  max-width: 960px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 30px 20px 60px;
+  flex: 1;
+}
+#jogo .page-heading { text-align: center; margin-bottom: 25px; }
+#jogo .eyebrow { color: var(--green); font-size: 10px; font-weight: 900; letter-spacing: 2.5px; }
+#jogo .page-heading h1 { font: 900 clamp(36px, 5vw, 56px)/0.95 "Barlow Condensed"; margin: 8px 0; }
+#jogo .page-heading h1 span { color: var(--green); }
+#jogo .page-heading p { color: var(--muted); font-size: 13px; }
+#jogo .game-hud {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 25px;
+}
+#jogo .hud-card {
+  background: linear-gradient(145deg, #171e26, #11161d);
+  border: 1px solid var(--line);
+  padding: 12px 16px;
+  border-radius: 12px;
+  text-align: center;
+}
+#jogo .hud-card small { display: block; font-size: 8px; color: var(--muted); font-weight: 800; letter-spacing: 0.8px; margin-bottom: 4px; }
+#jogo .hud-card strong { font: 900 26px "Barlow Condensed"; color: var(--green); }
+#jogo .hud-card select {
+  width: 100%;
+  background: #090e14;
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 6px;
+  font: 700 11px Inter;
+  outline: none;
+  cursor: pointer;
+  text-align: center;
+}
+#jogo .hud-card select:focus { border-color: var(--green); }
+#jogo .memory-grid {
+  display: grid;
+  gap: 14px;
+  margin: 0 auto;
+  min-height: 200px;
+  perspective: 1000px;
+}
+#jogo .memory-grid.easy { grid-template-columns: repeat(4, 1fr); max-width: 640px; }
+#jogo .memory-grid.medium { grid-template-columns: repeat(4, 1fr); max-width: 680px; }
+#jogo .memory-grid.hard { grid-template-columns: repeat(6, 1fr); max-width: 900px; }
+#jogo .memory-card {
+  height: 140px;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  cursor: pointer;
+}
+#jogo .memory-card.flip, #jogo .memory-card.matched {
+  transform: rotateY(180deg);
+}
+#jogo .memory-card.matched {
+  cursor: default;
+}
+#jogo .card-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+}
+#jogo .card-front {
+  background: linear-gradient(145deg, #18212b, #10151c);
+  color: var(--green);
+  font: 900 32px "Barlow Condensed", sans-serif;
+  box-shadow: inset 0 1px #ffffff10;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+#jogo .card-front:hover {
+  border-color: var(--green);
+  box-shadow: 0 0 18px #b8f36b25;
+}
+#jogo .card-back {
+  background: linear-gradient(145deg, #1a222c, #10151c);
+  transform: rotateY(180deg);
+  padding: 10px;
+}
+#jogo .memory-card.matched .card-back {
+  border-color: var(--green);
+  background: linear-gradient(145deg, #1e3021, #111c14);
+  box-shadow: 0 0 20px #b8f36b20;
+}
+#jogo .card-back svg { width: 75px; height: 75px; filter: drop-shadow(0 10px 10px #0008); }
+#jogo .card-back span { font: 800 13px "Barlow Condensed", sans-serif; color: var(--text); margin-top: 6px; text-align: center; }
+#jogo .actions-row {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+#jogo .primary-button {
+  border: 0;
+  background: linear-gradient(135deg, #d4ff91, #a6df59);
+  color: #18230d;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font: 900 12px Inter;
+  cursor: pointer;
+  transition: 0.25s;
+  box-shadow: 0 5px 20px #a9e84c25;
+}
+#jogo .primary-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 9px 28px #a9e84c45;
+}
+#jogo .full-width { width: 100%; margin-top: 15px; }
+#gameModals .modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(8px);
+  display: none;
+  place-items: center;
+  z-index: 200;
+  padding: 20px;
+}
+#gameModals .modal-overlay.active { display: grid; }
+#gameModals .modal-content {
+  background: linear-gradient(145deg, #171e26, #0d1217);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  max-width: 480px;
+  width: 100%;
+  padding: 24px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.8);
+}
+#gameModals .modal-content.text-center { text-align: center; }
+#gameModals .modal-content h2 { font: 900 32px "Barlow Condensed"; }
+#gameModals .modal-content h2 span { color: var(--green); }
+#gameModals .modal-desc { color: var(--muted); font-size: 13px; margin-top: 4px; }
+#gameModals .win-stats-preview {
+  display: flex;
+  justify-content: space-around;
+  background: #0d1217;
+  border: 1px solid var(--line);
+  padding: 12px;
+  border-radius: 10px;
+  margin: 18px 0;
+}
+#gameModals .win-stats-preview small { display: block; font-size: 8px; color: var(--muted); font-weight: 800; }
+#gameModals .win-stats-preview strong { font: 900 24px "Barlow Condensed"; color: var(--green); }
+#gameModals .input-group { text-align: left; margin-bottom: 10px; }
+#gameModals .input-group label { display: block; font-size: 10px; font-weight: 800; color: var(--muted); margin-bottom: 6px; letter-spacing: 0.5px; }
+#gameModals .input-group input {
+  width: 100%;
+  background: #090e14;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 12px;
+  color: var(--text);
+  font: 700 13px Inter;
+  outline: none;
+}
+#gameModals .input-group input:focus { border-color: var(--green); }
+#gameModals .modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 12px;
+}
+#gameModals .close-modal {
+  background: none;
+  border: none;
+  color: var(--muted);
+  font-size: 28px;
+  cursor: pointer;
+}
+#gameModals .close-modal:hover { color: #fff; }
+#gameModals .ranking-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 280px;
+  overflow-y: auto;
+  margin-bottom: 15px;
+}
+#gameModals .ranking-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #11161d;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  font-size: 12px;
+}
+#gameModals .ranking-item .rank-num { font: 900 18px "Barlow Condensed"; color: var(--green); width: 25px; }
+#gameModals .ranking-item .rank-details { flex: 1; margin: 0 10px; }
+#gameModals .ranking-item .rank-details strong { display: block; font: 800 15px "Barlow Condensed"; color: #fff; }
+#gameModals .ranking-item .rank-details small { color: var(--green); font-size: 10px; font-weight: 700; }
+#gameModals .ranking-item .rank-stats { text-align: right; font-weight: 800; color: var(--gold); }
+#gameModals .clear-ranking-btn {
+  background: none;
+  border: 1px solid #ff646450;
+  color: #ff8585;
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  font: 700 11px Inter;
+  cursor: pointer;
+  transition: .2s;
+}
+#gameModals .clear-ranking-btn:hover { background: #ff646420; }
+#jogo footer {
+  border-top: 1px solid #ffffff13;
+  background: #090c10;
+  padding: 25px 20px;
+  text-align: center;
+  margin-top: auto;
+}
+#jogo .footer-brand { color: white; text-decoration: none; font: 900 22px "Barlow Condensed"; }
+#jogo .footer-brand span { color: var(--green); }
+#jogo footer p { color: var(--muted); font-size: 11px; margin: 6px 0; }
+#jogo footer small { color: #59616b; font-size: 8px; letter-spacing: 1px; }
+@media (max-width: 680px)  {#jogo .game-hud { grid-template-columns: repeat(2, 1fr); }
+#jogo .memory-grid.easy, #jogo .memory-grid.medium { grid-template-columns: repeat(3, 1fr); gap: 10px; }
+#jogo .memory-grid.hard { grid-template-columns: repeat(4, 1fr); gap: 8px; }
+#jogo .memory-card { height: 110px; }
+#jogo .card-back svg { width: 55px; height: 55px; }
+#jogo .card-back span { font-size: 11px; }}
+</style>
+</head>
+<body><div class="background-texture"></div>
+<header class="topbar"><a class="brand" href="#" data-navigation="inicio">CAMISA<span>RARA</span><small>®</small></a>
+<nav class="desktop-nav"><button class="nav-link active" data-navigation="inicio">Início</button><button class="nav-link" data-navigation="catalogo">Catálogo</button><button class="nav-link" data-navigation="colecao">Minha coleção</button><button class="nav-link" data-navigation="estatisticas">Estatísticas</button><button class="nav-link" data-navigation="pacotes">Pacotes</button><button class="nav-link" data-navigation="perfil">Perfil</button><button class="nav-link" data-navigation="jogo">Jogo da memória</button></nav>
+<div class="header-right"><div class="coin-wallet"><span>✦</span><strong id="coins">500</strong></div><button class="user-avatar profile-shortcut" id="profileShortcut" data-navigation="perfil" aria-label="Abrir perfil">T</button></div></header>
+<main class="main-container">
+<section class="page active" id="inicio"><div class="welcome-row"><div><span class="eyebrow">SEU UNIVERSO DO FUTEBOL</span><h1>COLECIONE <span>LENDAS.</span></h1><p>Grandes camisas. Histórias inesquecíveis. Sua coleção começa aqui.</p></div><div class="level-box"><span>NÍVEL DO COLECIONADOR</span><strong id="playerLevel">01</strong><small id="playerXP">0/5 PACOTES</small><div class="progress-track"><div id="levelProgress"></div></div><small id="levelDescription">Abra pacotes para evoluir.</small></div></div>
+<div class="hero-banner"><span class="banner-number">01</span><div class="hero-content"><span class="hero-tag">UMA NOVA TEMPORADA COMEÇA</span><h2>SUA PRÓXIMA<br><span>LENDA ESTÁ AQUI.</span></h2><p>Abra pacotes, descubra uniformes raros e construa uma coleção digna de um verdadeiro apaixonado por futebol.</p><button class="primary-button" data-navigation="pacotes">EXPLORAR PACOTES <span>↗</span></button></div><div class="hero-decoration"><div class="hero-circle"></div><div class="hero-shirt" id="heroShirt"></div><span class="hero-decoration-text">FOOTBALL COLLECTION</span></div></div>
+<div class="quick-stats"><div class="quick-card"><span class="quick-icon">👕</span><div><small>CAMISAS COLETADAS</small><strong id="homeCount">0</strong></div></div><div class="quick-card"><span class="quick-icon">✦</span><div><small>MÉDIA DE RARIDADE</small><strong id="homeAverage">0/100</strong></div></div><div class="quick-card"><span class="quick-icon">◆</span><div><small>VALOR DO INVENTÁRIO</small><strong id="homeValue">R$ 0</strong></div></div><div class="quick-card"><span class="quick-icon">🏆</span><div><small>MELHOR RARIDADE</small><strong id="homeBest">0/100</strong></div></div></div>
+<div class="section-heading"><div><span class="eyebrow">SUAS DESCOBERTAS</span><h2>ADICIONADAS RECENTEMENTE</h2></div><button class="text-button" data-navigation="colecao">VER COLEÇÃO ↗</button></div><div class="shirt-grid" id="recentGrid"></div></section>
+<section class="page" id="catalogo"><div class="page-heading"><span class="eyebrow">BIBLIOTECA DE UNIFORMES</span><h1>CATÁLOGO <span>COMPLETO.</span></h1><p>Explore os uniformes disponíveis no universo Camisa Rara.</p></div><div class="catalog-toolbar"><input id="searchCatalog" type="search" placeholder="Pesquisar time..."><select id="filterCatalog"><option value="todos">Todas as categorias</option><option value="Clubes">Clubes</option><option value="Seleções">Seleções</option></select><select id="sortCatalog"><option value="nome">Nome</option><option value="raridade">Maior raridade</option><option value="valor">Maior valor</option></select></div><div class="catalog-summary"><span id="catalogCount">20 uniformes encontrados</span><span>COLEÇÃO DE REFERÊNCIA</span></div><div class="shirt-grid" id="catalogGrid"></div></section>
+<section class="page" id="colecao"><div class="page-heading"><span class="eyebrow">SEU ACERVO PARTICULAR</span><h1>MINHA <span>COLEÇÃO.</span></h1><p>Cada camisa conta uma história. Cuide das suas conquistas.</p></div><div class="collection-overview"><div><small>CAMISAS NO INVENTÁRIO</small><strong id="collectionCount">0</strong></div><div><small>VALOR ESTIMADO</small><strong id="collectionValue">R$ 0</strong></div><div><small>MÉDIA DE RARIDADE</small><strong id="collectionAverage">0/100</strong></div></div><div class="catalog-toolbar"><input id="searchCollection" type="search" placeholder="Pesquisar na coleção..." aria-label="Pesquisar camisas na coleção"><select id="filterCollection" aria-label="Filtrar por raridade"><option value="todos">Todas as raridades</option><option>Comum</option><option>Rara</option><option>Épica</option><option>Lendária</option><option>Mítica</option></select><select id="sortCollection" aria-label="Ordenar coleção"><option value="recentes">Mais recentes</option><option value="raridade">Maior raridade</option><option value="valor">Maior valor</option></select></div><div class="collection-actions"><label class="favorite-filter"><input type="checkbox" id="onlyFavorites"> Mostrar somente favoritos</label><button class="primary-button" id="addShirtButton" type="button">＋ ADICIONAR CAMISA</button></div><div class="shirt-grid" id="collectionGrid"></div></section>
+<section class="page" id="estatisticas"><div class="page-heading"><span class="eyebrow">SEU DESEMPENHO</span><h1>PAINEL DE <span>ESTATÍSTICAS.</span></h1><p>Acompanhe o crescimento e a qualidade do seu inventário.</p></div><div class="stats-grid"><div class="stat-panel"><small>TOTAL DE CAMISAS</small><strong id="statCount">0</strong><span>Peças no inventário</span></div><div class="stat-panel highlight"><small>MÉDIA DE RARIDADE</small><strong id="statAverage">0/100</strong><span>Pontuação média</span></div><div class="stat-panel"><small>VALOR DO INVENTÁRIO</small><strong id="statValue">R$ 0</strong><span>Valor fictício estimado</span></div><div class="stat-panel"><small>SUA MELHOR CAMISA</small><strong id="statBest">0/100</strong><span id="statBestName">Nenhuma peça</span></div></div><div class="analytics-grid"><div class="analytics-panel"><span class="eyebrow">DISTRIBUIÇÃO</span><h2>RARIDADES DA COLEÇÃO</h2><div id="rarityStats"></div></div><div class="analytics-panel"><span class="eyebrow">SUA JORNADA</span><h2>PROGRESSO</h2><p>Pacotes abertos desde o início da sua jornada.</p><div class="progress-info"><span>Total de pacotes</span><strong id="totalOpens">0</strong></div><p>Você recebe um bônus de moedas a cada três pacotes abertos.</p></div></div></section>
+<section class="page" id="pacotes"><div class="page-heading centered"><span class="eyebrow">A EMOÇÃO DA DESCOBERTA</span><h1>ABRA SEU <span>PRÓXIMO PACOTE.</span></h1><p>Uma camisa surpresa. Uma nova história para sua coleção.</p></div><div class="pack-showcase"><div class="pack-glow"></div><div class="pack-art" id="packArt"><div class="pack-symbol">CR</div><span>FOOTBALL</span><small>COLLECTOR SERIES</small></div><div class="pack-info"><span class="eyebrow">PACOTE CLÁSSICO</span><h2>UMA CAMISA.<br>UMA DESCOBERTA.</h2><p>Receba uma camisa aleatória. A raridade e o valor são definidos no momento da abertura.</p><div class="pack-price">100 <span>✦ MOEDAS</span></div><button class="primary-button open-pack-button" id="openPack">ABRIR PACOTE ↗</button><small class="pack-note">As moedas são virtuais e não possuem valor monetário real. A abertura é simulada.</small></div></div><div class="daily-reward-panel">
+<div class="daily-reward-copy"><span class="eyebrow">RECOMPENSA DIÁRIA</span><h2>UMA CAMISA GRÁTIS TODO DIA.</h2>
+<p>Volte diariamente para receber uma camisa surpresa sem gastar moedas e sem vender nenhuma peça.</p></div>
+<div class="daily-reward-action"><span class="daily-reward-badge">🎁 PRESENTE DO DIA</span>
+<button class="primary-button" id="claimDaily">RESGATAR CAMISA GRÁTIS ↗</button><small id="dailyStatus">Disponível agora</small></div>
+</div>
+<div class="odds-panel"><span class="eyebrow">CHANCES DE DESCOBERTA</span><h2>QUAL SERÁ SUA PRÓXIMA RARIDADE?</h2><div class="odds-grid"><div><span class="rarity common">Comum</span><strong>55%</strong></div><div><span class="rarity rare">Rara</span><strong>25%</strong></div><div><span class="rarity epic">Épica</span><strong>14%</strong></div><div><span class="rarity legendary">Lendária</span><strong>5%</strong></div><div><span class="rarity mythic">Mítica</span><strong>1%</strong></div></div></div><div id="packResult"></div></section>
+<section class="page" id="perfil">
+<div class="page-heading"><span class="eyebrow">SUA IDENTIDADE DE COLECIONADOR</span><h1>MEU <span>PERFIL.</span></h1><p>Personalize seu nome e sua identificação no Camisa Rara.</p></div>
+<div class="profile-layout">
+<div class="profile-preview">
+<div class="profile-avatar-large" id="profileAvatarLarge">T</div>
+<span class="eyebrow">COLECIONADOR</span><h2 id="profileNamePreview">Thulio</h2>
+<p id="profileLevelPreview">Nível 01 · Iniciante</p>
+<div class="profile-mini-stats"><div><strong id="profileShirtCount">0</strong><small>CAMISAS</small></div><div><strong id="profilePackCount">0</strong><small>PACOTES</small></div></div>
+</div>
+<div class="profile-editor">
+<span class="eyebrow">CONFIGURAÇÕES DA CONTA LOCAL</span><h2>EDITAR PERFIL</h2>
+<label for="profileNameInput">Nome de exibição</label><input id="profileNameInput" maxlength="22" placeholder="Digite seu nome">
+<label for="profileAvatarInput">Letra ou iniciais do avatar</label><input id="profileAvatarInput" maxlength="2" placeholder="Ex.: TP">
+<label for="profileColor">Cor do avatar</label><select id="profileColor"><option value="green">Verde-limão</option><option value="blue">Azul</option><option value="purple">Roxo</option><option value="gold">Dourado</option></select>
+<button class="primary-button" id="saveProfile">SALVAR PERFIL ↗</button>
+<p class="profile-note">Seu perfil e progresso ficam salvos neste navegador. Para ter a mesma conta em outros dispositivos, será necessário conectar um banco de dados e um sistema de login.</p>
+</div>
+</div>
+</section>
+<section class="page" id="jogo">
+<div class="page-heading"><span class="eyebrow">DESAFIO DE UNIFORMES</span><h1>JOGO DA <span>MEMÓRIA.</span></h1><p>Encontre os pares das camisas lendárias no menor tempo e com o menor número de tentativas!</p></div>
+<div class="game-hud">
+      <div class="hud-card">
+        <small>DIFICULDADE</small>
+        <select id="difficultySelect">
+          <option value="easy">Fácil (6 Pares)</option>
+          <option value="medium" selected>Médio (8 Pares)</option>
+          <option value="hard">Difícil (12 Pares)</option>
+        </select>
+      </div>
+      <div class="hud-card">
+        <small>TEMPO</small>
+        <strong id="timer">00:00</strong>
+      </div>
+      <div class="hud-card">
+        <small>TENTATIVAS</small>
+        <strong id="moves">0</strong>
+      </div>
+      <div class="hud-card">
+        <small>PARES ENCONTRADOS</small>
+        <strong id="matches">0 / 8</strong>
+      </div>
+    </div>
+
+    <!-- TABULEIRO DAS CARTAS -->
+    <div class="memory-grid medium" id="memoryGrid"></div>
+
+    <div class="actions-row">
+      <button class="primary-button" id="restartBtn">NOVO JOGO ↺</button>
+    </div>
+</section>
+</main>
+<div id="gameModals">
+<!-- MODAL PARA REGISTRAR NOME DO JOGADOR -->
+<div class="modal-overlay" id="winModal">
+  <div class="modal-content text-center">
+    <h2>🏆 PARABÉNS!</h2>
+    <p class="modal-desc">Você completou o jogo!</p>
+    
+    <div class="win-stats-preview">
+      <div><small>TEMPO</small><strong id="winTime">00:00</strong></div>
+      <div><small>TENTATIVAS</small><strong id="winMoves">0</strong></div>
+    </div>
+
+    <div class="input-group">
+      <label for="playerNameInput">DIGITE SEU NOME PARA O RANKING:</label>
+      <input type="text" id="playerNameInput" maxlength="15" placeholder="Ex: Thulio" autocomplete="off">
+    </div>
+
+    <button class="primary-button full-width" id="saveScoreBtn">SALVAR NO RANKING ↗</button>
+  </div>
+</div>
+
+<!-- MODAL DE RANKING -->
+<div class="modal-overlay" id="rankingModal">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h2>🏆 RANKING <span>GERAL</span></h2>
+      <button class="close-modal" id="closeRankingBtn">&times;</button>
+    </div>
+    <div class="ranking-list" id="rankingList"></div>
+    <button class="clear-ranking-btn" id="clearRankingBtn">Limpar Histórico</button>
+  </div>
+</div>
+</div><div class="shirt-modal" id="shirtModal" hidden><div class="shirt-modal-backdrop" data-close-modal></div><section class="shirt-modal-content" role="dialog" aria-modal="true" aria-labelledby="shirtModalTitle"><button class="modal-close" type="button" data-close-modal aria-label="Fechar">×</button><span class="eyebrow">GERENCIAR INVENTÁRIO</span><h2 id="shirtModalTitle">ADICIONAR CAMISA</h2><form id="shirtForm"><input type="hidden" id="editShirtId"><label for="shirtTeam">Time ou seleção</label><select id="shirtTeam" required></select><label for="shirtRarity">Raridade (0 a 100)</label><input id="shirtRarity" type="number" min="0" max="100" value="50" required><label for="shirtValue">Valor estimado (R$)</label><input id="shirtValue" type="number" min="0" step="1" value="150" required><div class="modal-actions"><button class="secondary-button" type="button" data-close-modal>Cancelar</button><button class="primary-button" type="submit">SALVAR CAMISA</button></div></form></section></div><footer><a class="footer-brand" href="#" data-navigation="inicio">CAMISA<span>RARA</span></a><p>Monte sua coleção. Descubra novas lendas.</p><small>PROJETO DE COLECIONÁVEIS VIRTUAIS • 2026</small></footer><div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+"use strict";
+const TIMES=[
+{id:1,team:"Brasil",category:"Seleções",colors:["#f5d928","#168c45"],pattern:"plain"},{id:2,team:"Argentina",category:"Seleções",colors:["#75c5e8","#fff"],pattern:"stripes"},{id:3,team:"Alemanha",category:"Seleções",colors:["#171717","#e4d8bc"],pattern:"plain"},{id:4,team:"França",category:"Seleções",colors:["#172e70","#fff"],pattern:"stripes"},{id:5,team:"Portugal",category:"Seleções",colors:["#c51d2c","#188447"],pattern:"band"},{id:6,team:"Espanha",category:"Seleções",colors:["#c51d2c","#f5cf35"],pattern:"band"},
+{id:7,team:"Flamengo",category:"Clubes",colors:["#d71920","#111"],pattern:"stripes"},{id:8,team:"Corinthians",category:"Clubes",colors:["#eee","#161616"],pattern:"plain"},{id:9,team:"Palmeiras",category:"Clubes",colors:["#087b46","#f2f2f2"],pattern:"plain"},{id:10,team:"Santos",category:"Clubes",colors:["#f4f4f4","#161616"],pattern:"plain"},{id:11,team:"São Paulo",category:"Clubes",colors:["#eee","#d71920"],pattern:"band"},{id:12,team:"Barcelona",category:"Clubes",colors:["#172b75","#b51d3b"],pattern:"stripes"},{id:13,team:"Real Madrid",category:"Clubes",colors:["#f5f3ed","#b9a36a"],pattern:"plain"},{id:14,team:"Manchester City",category:"Clubes",colors:["#79c9e8","#fff"],pattern:"plain"},{id:15,team:"Liverpool",category:"Clubes",colors:["#c8102e","#f2f2f2"],pattern:"plain"},{id:16,team:"Boca Juniors",category:"Clubes",colors:["#102c68","#f4cf35"],pattern:"band"},{id:17,team:"Milan",category:"Clubes",colors:["#c51d2c","#111"],pattern:"stripes"},{id:18,team:"PSG",category:"Clubes",colors:["#172b55","#e83b5b"],pattern:"band"},{id:19,team:"Ajax",category:"Clubes",colors:["#e6e6e6","#d71920"],pattern:"band"},{id:20,team:"Bayern de Munique",category:"Clubes",colors:["#d71920","#fff"],pattern:"stripes"}];
+const RARIDADES=[{nome:"Comum",min:0,max:39,chance:55,valorMin:35,valorMax:110,classe:"common"},{nome:"Rara",min:40,max:64,chance:25,valorMin:120,valorMax:350,classe:"rare"},{nome:"Épica",min:65,max:84,chance:14,valorMin:400,valorMax:950,classe:"epic"},{nome:"Lendária",min:85,max:96,chance:5,valorMin:1100,valorMax:3500,classe:"legendary"},{nome:"Mítica",min:97,max:100,chance:1,valorMin:5000,valorMax:18000,classe:"mythic"}];
+const $=id=>document.getElementById(id),SAVE_KEY="camisaRara_v2";
+function carregar(){try{const raw=localStorage.getItem(SAVE_KEY);if(!raw)return{coins:500,inventory:[],totalOpens:0};const d=JSON.parse(raw);if(!d||!Array.isArray(d.inventory)||!Number.isFinite(d.coins))throw Error("Save inválido");return{...d,coins:d.coins,inventory:d.inventory,totalOpens:d.totalOpens||0,profile:d.profile||{name:"Thulio",avatar:"T",color:"green"},lastDailyClaim:Number(d.lastDailyClaim||0)}}catch(e){console.warn("Save não pôde ser lido:",e);return{coins:500,inventory:[],totalOpens:0}}}
+let jogo=carregar();
+jogo.profile = jogo.profile || {name:"Thulio", avatar:"T", color:"green"};
+jogo.lastDailyClaim = Number(jogo.lastDailyClaim || 0);
+function salvar(){try{localStorage.setItem(SAVE_KEY,JSON.stringify(jogo))}catch(e){console.error(e);toast("Não foi possível salvar o progresso.")}}
+function dinheiro(v){return Number(v||0).toLocaleString("pt-BR",{style:"currency",currency:"BRL",maximumFractionDigits:0})}
+function media(){return jogo.inventory.length?jogo.inventory.reduce((s,c)=>s+c.rarity,0)/jogo.inventory.length:0}
+function valorTotal(){return jogo.inventory.reduce((s,c)=>s+c.value,0)}
+function melhor(){return jogo.inventory.reduce((m,c)=>!m||c.rarity>m.rarity?c:m,null)}
+function raridade(p){return RARIDADES.find(r=>p>=r.min&&p<=r.max)||RARIDADES[0]}
+function nivel(){return Math.floor(jogo.totalOpens/5)+1}
+function toast(msg){const el=$("toast");el.textContent=msg;el.classList.add("show");clearTimeout(toast.timer);toast.timer=setTimeout(()=>el.classList.remove("show"),2600)}
+
+function atualizarPerfilVisual(){
+ const p=jogo.profile||{name:"Colecionador",avatar:"C",color:"green"};
+ const nome=p.name||"Colecionador",avatar=(p.avatar||nome.slice(0,1)||"C").toUpperCase().slice(0,2);
+ const mini=$("profileShortcut"),large=$("profileAvatarLarge");
+ if(mini){mini.textContent=avatar;mini.className=`user-avatar profile-shortcut ${p.color||"green"}`;}
+ if(large){large.textContent=avatar;large.className=`profile-avatar-large ${p.color||"green"}`;}
+ if($("profileNamePreview"))$("profileNamePreview").textContent=nome;
+ if($("profileLevelPreview"))$("profileLevelPreview").textContent=`Nível ${String(nivel()).padStart(2,"0")} · ${nivel()>5?"Veterano":"Colecionador"}`;
+ if($("profileShirtCount"))$("profileShirtCount").textContent=jogo.inventory.length;
+ if($("profilePackCount"))$("profilePackCount").textContent=jogo.totalOpens;
+ if($("profileNameInput") && document.activeElement!==$("profileNameInput"))$("profileNameInput").value=nome;
+ if($("profileAvatarInput") && document.activeElement!==$("profileAvatarInput"))$("profileAvatarInput").value=avatar;
+ if($("profileColor"))$("profileColor").value=p.color||"green";
+}
+function salvarPerfil(){
+ const nome=$("profileNameInput").value.trim().slice(0,22);
+ const avatar=$("profileAvatarInput").value.trim().slice(0,2).toUpperCase() || nome.slice(0,1).toUpperCase() || "C";
+ const color=$("profileColor").value;
+ if(!nome){toast("Digite um nome para seu perfil.");return;}
+ jogo.profile={name:nome,avatar,color};salvar();atualizarPerfilVisual();toast("Perfil atualizado com sucesso!");
+}
+function atualizarRecompensaDiaria(){
+ const btn=$("claimDaily"),status=$("dailyStatus");if(!btn||!status)return;
+ const restante=24*60*60*1000-(Date.now()-jogo.lastDailyClaim);
+ if(restante<=0){btn.disabled=false;btn.textContent="RESGATAR CAMISA GRÁTIS ↗";status.textContent="Disponível agora";}
+ else{btn.disabled=true;btn.textContent="RECOMPENSA RESGATADA";const h=Math.floor(restante/3600000),m=Math.floor((restante%3600000)/60000);status.textContent=`Próxima camisa grátis em ${h}h ${m}min`;}
+}
+function resgatarCamisaDiaria(){
+ const restante=24*60*60*1000-(Date.now()-jogo.lastDailyClaim);
+ if(restante>0){atualizarRecompensaDiaria();toast("Sua recompensa diária ainda está no tempo de espera.");return;}
+ const c=gerarCamisa();jogo.inventory.push(c);jogo.lastDailyClaim=Date.now();jogo.totalOpens++;
+ salvar();atualizarTudo();atualizarRecompensaDiaria();
+ const r=raridade(c.rarity);
+ $("packResult").innerHTML=`<div class="result-card"><span class="eyebrow">PRESENTE DIÁRIO RESGATADO</span><div class="shirt-art">${desenho(c)}</div><span class="rarity ${r.classe}">${r.nome}</span><h2>${c.team}</h2><p>${c.category} · Raridade ${c.rarity}/100</p><div class="result-price">${dinheiro(c.value)}</div><p>Você recebeu esta camisa gratuitamente. Nenhuma moeda foi descontada!</p><div class="result-actions"><button class="secondary-button" id="goCollectionDaily">VER COLEÇÃO</button></div></div>`;
+ $("goCollectionDaily").addEventListener("click",()=>navegar("colecao"));
+ toast(`${c.team} recebida gratuitamente!`);
+}
+
+function navegar(id){if(!$(id))return;document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));document.querySelectorAll("[data-navigation]").forEach(b=>b.classList.toggle("active",b.dataset.navigation===id));$(id).classList.add("active");window.scrollTo({top:0,behavior:"smooth"});atualizarTudo()}
+document.querySelectorAll("[data-navigation]").forEach(b=>b.addEventListener("click",e=>{e.preventDefault();navegar(b.dataset.navigation)}));
+function desenho(c){const uid="g"+Math.random().toString(36).slice(2,10);let extra=c.pattern==="stripes"?`<path d="M48 18h14v92H48zM78 18h14v92H78z" fill="${c.colors[1]}"/>`:c.pattern==="band"?`<path d="M25 55h90v23H25z" fill="${c.colors[1]}"/>`:"";return `<svg viewBox="0 0 140 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Camisa ${c.team}"><defs><linearGradient id="${uid}" x1="0" y1="0" x2="1" y2="1"><stop stop-color="${c.colors[0]}"/><stop offset="1" stop-color="${c.colors[0]}" stop-opacity=".76"/></linearGradient></defs><path d="M43 13 20 24 4 58l20 11 10-17v83h72V52l10 17 20-11-16-34-23-11-13 13H56z" fill="url(#${uid})" stroke="#ffffff55" stroke-width="2"/>${extra}<path d="M53 13q17 17 34 0" fill="none" stroke="${c.colors[1]}" stroke-width="6"/><path d="M59 30h22v16H59z" fill="${c.colors[1]}" opacity=".85"/><text x="70" y="96" text-anchor="middle" font-size="22" font-weight="900" fill="${c.colors[1]}" font-family="Arial">10</text></svg>`}
+function dadosCatalogo(t,i){const r=RARIDADES[i%5];return{...t,rarity:Math.floor((r.min+r.max)/2),value:Math.round((r.valorMin+r.valorMax)/2),tier:r.nome}}
+function renderCatalogo(){const grid=$("catalogGrid"),q=$("searchCatalog").value.trim().toLocaleLowerCase("pt-BR"),f=$("filterCatalog").value,o=$("sortCatalog").value;let arr=TIMES.map(dadosCatalogo).filter(c=>c.team.toLocaleLowerCase("pt-BR").includes(q)&&(f==="todos"||c.category===f));if(o==="raridade")arr.sort((a,b)=>b.rarity-a.rarity);if(o==="valor")arr.sort((a,b)=>b.value-a.value);if(o==="nome")arr.sort((a,b)=>a.team.localeCompare(b.team,"pt-BR"));$("catalogCount").textContent=`${arr.length} uniformes encontrados`;grid.innerHTML=arr.length?arr.map(c=>{const n=jogo.inventory.filter(x=>x.team===c.team).length,r=raridade(c.rarity);return `<article class="shirt-card">${n?`<span class="shirt-quantity">✓ ${n}x</span>`:""}<div class="shirt-art">${desenho(c)}</div><div class="shirt-info"><span class="rarity ${r.classe}">${r.nome}</span><h3>${c.team}</h3><p>${c.category}</p><div class="shirt-data"><span>Raridade de referência</span><strong>${c.rarity}/100</strong></div></div></article>`}).join(""):`<div class="empty-state"><strong>NENHUM UNIFORME ENCONTRADO</strong>Tente outra pesquisa.</div>`}
+function renderColecao(){const grid=$("collectionGrid"),q=$("searchCollection").value.trim().toLocaleLowerCase("pt-BR"),f=$("filterCollection").value,o=$("sortCollection").value,soFavoritos=$("onlyFavorites").checked;let arr=jogo.inventory.filter(c=>c.team.toLocaleLowerCase("pt-BR").includes(q)&&(f==="todos"||c.tier===f)&&(!soFavoritos||c.favorite));if(o==="raridade")arr.sort((a,b)=>b.rarity-a.rarity);if(o==="valor")arr.sort((a,b)=>b.value-a.value);if(o==="recentes")arr.sort((a,b)=>new Date(b.acquiredAt||0)-new Date(a.acquiredAt||0));$("collectionCount").textContent=jogo.inventory.length;$("collectionValue").textContent=dinheiro(valorTotal());$("collectionAverage").textContent=`${media().toFixed(1)}/100`;grid.innerHTML=arr.length?arr.map(c=>{const r=raridade(c.rarity);return `<article class="shirt-card managed-shirt-card ${c.tier==="Mítica"?"mythic-card":c.tier==="Lendária"?"legendary-card":""}"><button class="favorite-button ${c.favorite?"is-favorite":""}" type="button" data-favorite="${c.id}" aria-label="${c.favorite?"Remover dos favoritos":"Adicionar aos favoritos"}" aria-pressed="${!!c.favorite}">${c.favorite?"★":"☆"}</button><div class="shirt-art">${desenho(c)}</div><div class="shirt-info"><span class="rarity ${r.classe}">${r.nome}</span><h3>${c.team}</h3><p>${c.category}</p><div class="shirt-data"><span>Raridade</span><strong>${c.rarity}/100</strong></div><div class="shirt-data"><span>Valor estimado</span><strong>${dinheiro(c.value)}</strong></div><div class="shirt-management"><button class="secondary-button" type="button" data-edit="${c.id}">EDITAR</button><button class="delete-shirt-button" type="button" data-delete="${c.id}">EXCLUIR</button></div><button class="sell-button" data-sell="${c.id}">VENDER CAMISA · <strong>${dinheiro(Math.max(10,Math.floor(c.value*0.7)))}</strong></button></div></article>`}).join(""):`<div class="empty-state"><strong>${soFavoritos?"NENHUM FAVORITO AINDA":"SUA COLEÇÃO ESTÁ VAZIA"}</strong>${soFavoritos?"Marque uma camisa com a estrela para encontrá-la aqui.":"Adicione uma camisa ou abra um pacote para começar!"}</div>`}
+
+
+function abrirEditorCamisa(id=null){
+ const form=$("shirtForm"),select=$("shirtTeam"),item=id?jogo.inventory.find(c=>String(c.id)===String(id)):null;
+ if(!select.options.length)select.innerHTML=TIMES.map(t=>`<option value="${t.id}">${t.team} — ${t.category}</option>`).join("");
+ $("shirtModalTitle").textContent=item?"EDITAR CAMISA":"ADICIONAR CAMISA";
+ $("editShirtId").value=item?item.id:"";
+ $("shirtTeam").value=String(item?item.idBase||TIMES.find(t=>t.team===item.team)?.id||1:TIMES[0].id);
+ $("shirtRarity").value=item?item.rarity:50;
+ $("shirtValue").value=item?item.value:150;
+ $("shirtModal").hidden=false;document.body.classList.add("modal-open");$("shirtTeam").focus();
+}
+function fecharEditorCamisa(){ $("shirtModal").hidden=true;document.body.classList.remove("modal-open");$("addShirtButton").focus(); }
+function salvarCamisaManual(e){
+ e.preventDefault();
+ const id=$("editShirtId").value,base=TIMES.find(t=>t.id===Number($("shirtTeam").value)),p=Number($("shirtRarity").value),v=Number($("shirtValue").value);
+ if(!base||!Number.isInteger(p)||p<0||p>100||!Number.isFinite(v)||v<0){toast("Confira os dados informados.");return;}
+ const existente=id?jogo.inventory.find(c=>String(c.id)===String(id)):null;
+ const camisa={...(existente||{}),...base,id:existente?existente.id:Date.now()+Math.random(),rarity:p,value:v,tier:raridade(p).nome,acquiredAt:existente?.acquiredAt||new Date().toISOString(),favorite:existente?.favorite||false};
+ if(existente)jogo.inventory[jogo.inventory.indexOf(existente)]=camisa;else jogo.inventory.push(camisa);
+ salvar();fecharEditorCamisa();atualizarTudo();toast(existente?"Camisa atualizada!":"Camisa adicionada à coleção!");
+}
+function excluirCamisa(id){
+ const i=jogo.inventory.findIndex(c=>String(c.id)===String(id));if(i<0){toast("Camisa não encontrada.");return;}
+ const c=jogo.inventory[i];if(!confirm(`Excluir ${c.team} da sua coleção? Esta ação não pode ser desfeita.`))return;
+ jogo.inventory.splice(i,1);salvar();atualizarTudo();toast("Camisa excluída da coleção.");
+}
+function alternarFavorito(id){
+ const c=jogo.inventory.find(x=>String(x.id)===String(id));if(!c)return;
+ c.favorite=!c.favorite;salvar();renderColecao();toast(c.favorite?"Camisa adicionada aos favoritos.":"Camisa removida dos favoritos.");
+}
+
+function venderCamisa(id){
+ const index=jogo.inventory.findIndex(c=>String(c.id)===String(id));
+ if(index<0){toast("Esta camisa não foi encontrada.");return;}
+ const c=jogo.inventory[index],preco=Math.max(10,Math.floor(c.value*0.7));
+ if(!confirm(`Vender ${c.team} por ${dinheiro(preco)} em moedas? Esta ação não pode ser desfeita.`))return;
+ jogo.inventory.splice(index,1);jogo.coins+=preco;salvar();atualizarTudo();
+ toast(`${c.team} vendida! +${preco} moedas.`);
+}
+
+function renderStats(){const n=jogo.inventory.length,m=media(),b=melhor();$("statCount").textContent=n;$("statAverage").textContent=`${m.toFixed(1)}/100`;$("statValue").textContent=dinheiro(valorTotal());$("statBest").textContent=b?`${b.rarity}/100`:"0/100";$("statBestName").textContent=b?b.team:"Nenhuma peça";$("totalOpens").textContent=jogo.totalOpens;const xp=jogo.totalOpens%5,p=xp/5*100;$("playerLevel").textContent=String(nivel()).padStart(2,"0");$("playerXP").textContent=`${xp}/5 PACOTES`;$("levelProgress").style.width=p+"%";$("levelDescription").textContent=`${xp} de 5 pacotes para alcançar o próximo nível.`;$("rarityStats").innerHTML=RARIDADES.map(r=>{const count=jogo.inventory.filter(c=>c.tier===r.nome).length,pc=n?count/n*100:0;return `<div class="rarity-row"><div class="rarity-label"><span class="rarity ${r.classe}">${r.nome}</span><strong>${count} (${pc.toFixed(1)}%)</strong></div><div class="progress-track"><div style="width:${pc}%"></div></div></div>`}).join("")}
+function renderInicio(){$("homeCount").textContent=jogo.inventory.length;$("homeAverage").textContent=`${media().toFixed(1)}/100`;$("homeValue").textContent=dinheiro(valorTotal());const b=melhor();$("homeBest").textContent=b?`${b.rarity}/100`:"0/100";const recent=[...jogo.inventory].sort((a,b)=>b.id-a.id).slice(0,4);$("recentGrid").innerHTML=recent.length?recent.map(c=>{const r=raridade(c.rarity);return `<article class="shirt-card"><div class="shirt-art">${desenho(c)}</div><div class="shirt-info"><span class="rarity ${r.classe}">${r.nome}</span><h3>${c.team}</h3><div class="shirt-data"><span>Raridade</span><strong>${c.rarity}/100</strong></div></div></article>`}).join(""):`<div class="empty-state"><strong>SUA PRIMEIRA CAMISA ESTÁ ESPERANDO!</strong>Abra seu primeiro pacote para começar a coleção.</div>`;$("coins").textContent=jogo.coins.toLocaleString("pt-BR")}
+function sortear(){let n=Math.random()*100,s=0;for(const r of RARIDADES){s+=r.chance;if(n<s)return r}return RARIDADES[0]}
+function gerarCamisa(){const t=TIMES[Math.floor(Math.random()*TIMES.length)],r=sortear(),p=Math.floor(Math.random()*(r.max-r.min+1))+r.min,v=Math.round((r.valorMin+Math.random()*(r.valorMax-r.valorMin))/5)*5;return{...t,id:Date.now()+Math.random(),rarity:p,value:v,tier:r.nome,acquiredAt:new Date().toISOString()}}
+let abrindo=false;function abrirPacote(){if(abrindo)return;if(jogo.coins<100){toast("Você não possui moedas suficientes!");return}abrindo=true;const btn=$("openPack"),pack=$("packArt"),result=$("packResult");btn.disabled=true;btn.textContent="ABRINDO PACOTE...";pack.style.transform="scale(1.12) rotate(8deg)";pack.style.filter="brightness(1.5)";result.innerHTML=`<div class="result-card"><h2>REVELANDO SUA PRÓXIMA DESCOBERTA...</h2><p>A sorte está sendo lançada.</p></div>`;setTimeout(()=>{jogo.coins-=100;const c=gerarCamisa();jogo.inventory.push(c);jogo.totalOpens++;const bonus=jogo.totalOpens%3===0;if(bonus)jogo.coins+=100;const r=raridade(c.rarity);result.innerHTML=`<div class="result-card"><span class="eyebrow">${bonus?"BÔNUS DE COLECIONADOR!":"NOVA DESCOBERTA"}</span><div class="shirt-art">${desenho(c)}</div><span class="rarity ${r.classe}">${r.nome}</span><h2>${c.team}</h2><p>${c.category} · Raridade ${c.rarity}/100</p><div class="result-price">${dinheiro(c.value)}</div>${bonus?"<p>Você ganhou 100 moedas de bônus!</p>":""}<div class="result-actions"><button class="secondary-button" id="goCollection">VER COLEÇÃO</button></div></div>`;pack.style.transform="";pack.style.filter="";abrindo=false;$("goCollection").addEventListener("click",()=>navegar("colecao"));salvar();atualizarTudo();atualizarRecompensaDiaria();toast(`${c.team} adicionada à sua coleção!`)},1100)}
+function atualizarTudo(){renderInicio();renderCatalogo();renderColecao();renderStats();atualizarPerfilVisual();$("coins").textContent=jogo.coins.toLocaleString("pt-BR");$("openPack").disabled=jogo.coins<100;}
+["searchCatalog","filterCatalog","sortCatalog"].forEach(id=>$(id).addEventListener(id.startsWith("search")?"input":"change",renderCatalogo));["searchCollection","filterCollection","sortCollection","onlyFavorites"].forEach(id=>$(id).addEventListener(id==="searchCollection"?"input":"change",renderColecao));$("addShirtButton").addEventListener("click",()=>abrirEditorCamisa());$("shirtForm").addEventListener("submit",salvarCamisaManual);$("shirtModal").addEventListener("click",e=>{if(e.target.hasAttribute("data-close-modal"))fecharEditorCamisa();});$("collectionGrid").addEventListener("click",e=>{const fav=e.target.closest("[data-favorite]"),edit=e.target.closest("[data-edit]"),del=e.target.closest("[data-delete]");if(fav)alternarFavorito(fav.dataset.favorite);if(edit)abrirEditorCamisa(edit.dataset.edit);if(del)excluirCamisa(del.dataset.delete);});$("openPack").addEventListener("click",abrirPacote);
+$("claimDaily").addEventListener("click",resgatarCamisaDiaria);
+$("saveProfile").addEventListener("click",salvarPerfil);
+$("collectionGrid").addEventListener("click",e=>{const btn=e.target.closest("[data-sell]");if(btn)venderCamisa(btn.dataset.sell);});
+$("heroShirt").innerHTML=desenho(TIMES[0]);atualizarTudo();atualizarPerfilVisual();atualizarRecompensaDiaria();console.log("Camisa Rara iniciado com sucesso.");
+</script>
+<script>
+(function(){
+const TIMES = [
+  { id: 1, team: "Brasil", colors: ["#f5d928", "#168c45"], pattern: "plain" },
+  { id: 2, team: "Argentina", colors: ["#75c5e8", "#fff"], pattern: "stripes" },
+  { id: 3, team: "Alemanha", colors: ["#171717", "#e4d8bc"], pattern: "plain" },
+  { id: 4, team: "França", colors: ["#172e70", "#fff"], pattern: "stripes" },
+  { id: 5, team: "Portugal", colors: ["#c51d2c", "#188447"], pattern: "band" },
+  { id: 6, team: "Espanha", colors: ["#c51d2c", "#f5cf35"], pattern: "band" },
+  { id: 7, team: "Flamengo", colors: ["#d71920", "#111"], pattern: "stripes" },
+  { id: 8, team: "Corinthians", colors: ["#eee", "#161616"], pattern: "plain" },
+  { id: 9, team: "Palmeiras", colors: ["#087b46", "#f2f2f2"], pattern: "plain" },
+  { id: 10, team: "Santos", colors: ["#f4f4f4", "#161616"], pattern: "plain" },
+  { id: 11, team: "São Paulo", colors: ["#eee", "#d71920"], pattern: "band" },
+  { id: 12, team: "Barcelona", colors: ["#172b75", "#b51d3b"], pattern: "stripes" },
+  { id: 13, team: "Real Madrid", colors: ["#f5f3ed", "#b9a36a"], pattern: "plain" },
+  { id: 14, team: "Man. City", colors: ["#79c9e8", "#fff"], pattern: "plain" },
+  { id: 15, team: "Liverpool", colors: ["#c8102e", "#f2f2f2"], pattern: "plain" },
+  { id: 16, team: "Boca Juniors", colors: ["#102c68", "#f4cf35"], pattern: "band" },
+  { id: 17, team: "Milan", colors: ["#c51d2c", "#111"], pattern: "stripes" },
+  { id: 18, team: "PSG", colors: ["#172b55", "#e83b5b"], pattern: "band" },
+  { id: 19, team: "Ajax", colors: ["#e6e6e6", "#d71920"], pattern: "band" },
+  { id: 20, team: "Bayern", colors: ["#d71920", "#fff"], pattern: "stripes" }
+];
+
+const $ = id => document.getElementById(id);
+
+let firstCard = null;
+let secondCard = null;
+let lockBoard = false;
+let moves = 0;
+let matches = 0;
+let totalPairs = 8;
+
+let timerInterval = null;
+let secondsElapsed = 0;
+let timerStarted = false;
+
+function toast(msg) {
+  const el = $("toast");
+  if (!el) return;
+  el.textContent = msg;
+  el.classList.add("show");
+  clearTimeout(toast.timer);
+  toast.timer = setTimeout(() => el.classList.remove("show"), 3000);
+}
+
+function formatarTempo(sec) {
+  const m = String(Math.floor(sec / 60)).padStart(2, '0');
+  const s = String(sec % 60).padStart(2, '0');
+  return `${m}:${s}`;
+}
+
+function iniciarCronometro() {
+  if (timerStarted) return;
+  timerStarted = true;
+  secondsElapsed = 0;
+  clearInterval(timerInterval);
+  timerInterval = setInterval(() => {
+    secondsElapsed++;
+    $("timer").textContent = formatarTempo(secondsElapsed);
+  }, 1000);
+}
+
+function pararCronometro() {
+  clearInterval(timerInterval);
+  timerStarted = false;
+}
+
+function desenho(c) {
+  const uid = "g" + Math.random().toString(36).slice(2, 10);
+  let extra = c.pattern === "stripes" 
+    ? `<path d="M48 18h14v92H48zM78 18h14v92H78z" fill="${c.colors[1]}"/>` 
+    : c.pattern === "band" 
+    ? `<path d="M25 55h90v23H25z" fill="${c.colors[1]}"/>` 
+    : "";
+
+  return `<svg viewBox="0 0 140 150" xmlns="http://www.w3.org/2000/svg" role="img">
+    <defs>
+      <linearGradient id="${uid}" x1="0" y1="0" x2="1" y2="1">
+        <stop stop-color="${c.colors[0]}"/>
+        <stop offset="1" stop-color="${c.colors[0]}" stop-opacity=".76"/>
+      </linearGradient>
+    </defs>
+    <path d="M43 13 20 24 4 58l20 11 10-17v83h72V52l10 17 20-11-16-34-23-11-13 13H56z" fill="url(#${uid})" stroke="#ffffff55" stroke-width="2"/>
+    ${extra}
+    <path d="M53 13q17 17 34 0" fill="none" stroke="${c.colors[1]}" stroke-width="6"/>
+    <path d="M59 30h22v16H59z" fill="${c.colors[1]}" opacity=".85"/>
+    <text x="70" y="96" text-anchor="middle" font-size="22" font-weight="900" fill="${c.colors[1]}" font-family="Arial">10</text>
+  </svg>`;
+}
+
+function iniciarJogo() {
+  const grid = $("memoryGrid");
+  const diffSelect = $("difficultySelect");
+  if (!grid || !diffSelect) return;
+
+  pararCronometro();
+  $("timer").textContent = "00:00";
+
+  const diff = diffSelect.value;
+  if (diff === "easy") totalPairs = 6;
+  else if (diff === "medium") totalPairs = 8;
+  else if (diff === "hard") totalPairs = 12;
+
+  grid.className = `memory-grid ${diff}`;
+  grid.innerHTML = "";
+
+  firstCard = null;
+  secondCard = null;
+  lockBoard = false;
+  moves = 0;
+  matches = 0;
+
+  $("moves").textContent = "0";
+  $("matches").textContent = `0 / ${totalPairs}`;
+
+  const timesEmbaralhados = [...TIMES].sort(() => Math.random() - 0.5);
+  const selecionados = timesEmbaralhados.slice(0, totalPairs);
+  const cartas = [...selecionados, ...selecionados].sort(() => Math.random() - 0.5);
+
+  cartas.forEach(item => {
+    const card = document.createElement("div");
+    card.classList.add("memory-card");
+    card.dataset.team = item.team;
+
+    card.innerHTML = `
+      <div class="card-face card-front">CR</div>
+      <div class="card-face card-back">
+        ${desenho(item)}
+        <span>${item.team}</span>
+      </div>
+    `;
+
+    card.addEventListener("click", virarCarta);
+    grid.appendChild(card);
+  });
+}
+
+function virarCarta() {
+  if (lockBoard || this === firstCard || this.classList.contains("matched")) return;
+
+  iniciarCronometro();
+  this.classList.add("flip");
+
+  if (!firstCard) {
+    firstCard = this;
+    return;
+  }
+
+  secondCard = this;
+  moves++;
+  $("moves").textContent = moves;
+
+  verificarPar();
+}
+
+function verificarPar() {
+  const ehIgual = firstCard.dataset.team === secondCard.dataset.team;
+
+  if (ehIgual) {
+    firstCard.classList.add("matched");
+    secondCard.classList.add("matched");
+    matches++;
+    $("matches").textContent = `${matches} / ${totalPairs}`;
+    resetarRodada();
+
+    if (matches === totalPairs) {
+      pararCronometro();
+      setTimeout(exibirModalVitoria, 400);
+    }
+  } else {
+    lockBoard = true;
+    setTimeout(() => {
+      firstCard.classList.remove("flip");
+      secondCard.classList.remove("flip");
+      resetarRodada();
+    }, 900);
+  }
+}
+
+function resetarRodada() {
+  [firstCard, secondCard] = [null, null];
+  lockBoard = false;
+}
+
+function exibirModalVitoria() {
+  $("winTime").textContent = formatarTempo(secondsElapsed);
+  $("winMoves").textContent = moves;
+  $("playerNameInput").value = "";
+  $("winModal").classList.add("active");
+  $("playerNameInput").focus();
+}
+
+function obterRanking() {
+  try {
+    return JSON.parse(localStorage.getItem("camisaRara_ranking")) || [];
+  } catch(e) {
+    return [];
+  }
+}
+
+function salvarResultadoRanking(nome, tempo, jogadas) {
+  const diffSelect = $("difficultySelect");
+  const diffMap = { easy: "Fácil", medium: "Médio", hard: "Difícil" };
+  const ranking = obterRanking();
+
+  ranking.push({
+    nome: nome || "Anônimo",
+    dificuldade: diffMap[diffSelect.value] || "Médio",
+    tempo: tempo,
+    jogadas: jogadas,
+    data: new Date().toLocaleDateString("pt-BR")
+  });
+
+  ranking.sort((a, b) => a.tempo - b.tempo || a.jogadas - b.jogadas);
+  localStorage.setItem("camisaRara_ranking", JSON.stringify(ranking.slice(0, 10)));
+}
+
+function renderizarRanking() {
+  const container = $("rankingList");
+  const ranking = obterRanking();
+
+  if (ranking.length === 0) {
+    container.innerHTML = `<p style="text-align:center; color:var(--muted); padding:20px; font-size:12px;">Nenhum registro encontrado ainda. Jogue uma partida!</p>`;
+    return;
+  }
+
+  container.innerHTML = ranking.map((item, index) => `
+    <div class="ranking-item">
+      <span class="rank-num">#${index + 1}</span>
+      <div class="rank-details">
+        <strong>${item.nome}</strong>
+        <small>${item.dificuldade} • ${item.data}</small>
+      </div>
+      <div class="rank-stats">
+        <span>⏱️ ${formatarTempo(item.tempo)}</span><br>
+        <small style="color:var(--muted);">${item.jogadas} jogadas</small>
+      </div>
+    </div>
+  `).join('');
+}
+
+// INICIALIZAÇÃO SEGURA
+function configurarEventos() {
+  const restartBtn = $("restartBtn");
+  const diffSelect = $("difficultySelect");
+  const openRankingBtn = $("openRankingBtn");
+  const closeRankingBtn = $("closeRankingBtn");
+  const clearRankingBtn = $("clearRankingBtn");
+  const rankingModal = $("rankingModal");
+  const saveScoreBtn = $("saveScoreBtn");
+  const winModal = $("winModal");
+
+  if (restartBtn) restartBtn.addEventListener("click", iniciarJogo);
+  if (diffSelect) diffSelect.addEventListener("change", iniciarJogo);
+
+  if (openRankingBtn) {
+    openRankingBtn.addEventListener("click", () => {
+      renderizarRanking();
+      rankingModal.classList.add("active");
+    });
+  }
+
+  if (closeRankingBtn) {
+    closeRankingBtn.addEventListener("click", () => {
+      rankingModal.classList.remove("active");
+    });
+  }
+
+  if (clearRankingBtn) {
+    clearRankingBtn.addEventListener("click", () => {
+      localStorage.removeItem("camisaRara_ranking");
+      renderizarRanking();
+      toast("Ranking limpo!");
+    });
+  }
+
+  if (saveScoreBtn) {
+    saveScoreBtn.addEventListener("click", () => {
+      const nomeInput = $("playerNameInput").value.trim();
+      salvarResultadoRanking(nomeInput, secondsElapsed, moves);
+      winModal.classList.remove("active");
+      renderizarRanking();
+      rankingModal.classList.add("active");
+      toast("Pontuação salva no ranking!");
+    });
+  }
+
+  iniciarJogo();
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", configurarEventos);
+} else {
+  configurarEventos();
+}
+})();
+</script>
+</body></html>
